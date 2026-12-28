@@ -21,7 +21,18 @@ const skills = [
     {name: "Arduino", level: 60, category: "hardware"},
     {name: "ESP32", level: 55, category: "hardware"},
     {name: "Code Composer Studio", level: 60, category: "tools"},
-    {name: "MSPM0", level: 60, category: "hardware"}
+    {name: "MSPM0", level: 60, category: "hardware"},
+    {name: "Assembly", level: 55, category: "software"},
+    {name: "Java", level: 45, category: "software"},
+    {name: "Siemens QuestaSim", level: 65, category: "tools"},
+    {name: "Synopsys Design Compiler", level: 55, category: "tools"},
+    {name: "Cadence Innovus", level: 50, category: "tools"},
+    {name: "Synopsys Verdi", level: 55, category: "tools"},
+    {name: "Synopsys ZeBu", level: 45, category: "tools"},
+    {name: "HSPICE", level: 55, category: "tools"},
+    {name: "AMD Vivado", level: 60, category: "tools"},
+    {name: "Vitis HLS / Model Composer", level: 50, category: "tools"},
+    {name: "HyperLynx", level: 40, category: "tools"}
 ];
 
 const categories = ["all", "software", "hardware", "tools"]

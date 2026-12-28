@@ -23,7 +23,7 @@ export const HeroSection = () => {
                 </h1>
                 <p className = "text-md md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-4">
 
-                    Welcome to my website!
+                    Silicon Design Engineer at AMD · M.S. ECE student at Georgia Tech
 
                 </p>
                 <div className = "pt-4 opacity-0 animate-fade-in-delay-4">

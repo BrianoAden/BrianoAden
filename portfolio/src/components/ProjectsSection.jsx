@@ -32,7 +32,7 @@ const projects = [
     {
         id: 4,
         title: "32b-RISCV",
-        description: "My current project! I am working on implementing a full 32b-RISC-V soft processor in Verilog, using Questasim to verify functionality.",
+        description: "Implementing a full 32-bit RISC-V soft processor in Verilog, using QuestaSim to verify functionality.",
         image: "projects/riscv.jpeg",
         tags: ["Magic", "Verilog", "Siemens Questasim", "Irsim", "Innovus P&R", "RISC-V", "Computer Architecture"],
         demoUrl: "#",
@@ -81,7 +81,25 @@ const projects = [
         image: "projects/rover.png",
         tags: ["ESP32", "Motor Control", "C++", "Embedded Systems", "PCB Design", "Power Distribution", "RF Communications"],
         demoUrl: "#",
-        githubUrl: "https://github.com/BrianoAden/Rover-ELEC"  
+        githubUrl: "https://github.com/BrianoAden/Rover-ELEC"
+    },
+    {
+        id: 10,
+        title: "Systolic Array Matrix Multiplier",
+        description: "Designed a hierarchical systolic array for pipelined 4x4, 16-bit matrix multiplication in Model Composer, reaching a 136 MHz clock, and explored Vitis HLS pragma optimizations with AXI4-Lite ARM interfacing.",
+        image: "projects/systolic_array.svg",
+        tags: ["Vitis Model Composer", "Vitis HLS", "AMD Vivado", "MATLAB", "C++", "AXI4-Lite"],
+        demoUrl: "#",
+        githubUrl: "#"
+    },
+    {
+        id: 11,
+        title: "5-Stage Scoreboard Processor",
+        description: "Implemented a 5-stage scoreboard architecture in C, achieving a 50.93% increase in MIPS by adding dynamic register renaming to eliminate WAW and WAR hazards.",
+        image: "projects/scoreboard.svg",
+        tags: ["C", "Computer Architecture", "Scoreboarding", "Register Renaming", "Simulation"],
+        demoUrl: "#",
+        githubUrl: "#"
     }
 ]
 

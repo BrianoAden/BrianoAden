@@ -1,10 +1,10 @@
 ## Hello!
 
-My name is Aden Briano, and I am a current Senior at Rice University in Houston, TX, studying Electrical and Computer Engineering. 
+My name is Aden Briano. I'm a Silicon Design Engineer at AMD in Austin, TX, and I'm pursuing my M.S. in Electrical and Computer Engineering at Georgia Tech. I earned my B.S. in Electrical and Computer Engineering from Rice University in May 2026.
 
-I'm currently working on a 64-bit RISC-V soft processor called the A^2 Processor. At the time this README was last updated (December 2025), I am in the process of joining AMD in Austin, TX as an Emulation Engineering Intern. Check out my website [adenbriano.fyi](https://www.adenbriano.fyi/)!
+I'm interested in digital IC design, computer architecture, and VLSI. Some of my recent work includes a Snake game ASIC, a systolic array matrix multiplier, and a compute-in-memory unit for RISC-V. Check out my website [adenbriano.fyi](https://www.adenbriano.fyi/)!
 
-I'm currently diving deeper into Verilog and C programming. If you have good resources or want to collaborate on a project, let me know!
+If you have good resources or want to collaborate on a project, let me know!
 
 Feel free to talk to me about video games, chess, travel, or anything you want! You can reach me by email at brianoeaden@gmail.com or message me on my LinkedIn, which can be found on this page. 
 
