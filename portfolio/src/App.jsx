@@ -4,6 +4,7 @@ import { Home } from "./pages/Home";
 import { Resume } from "./pages/Resume";
 import { SnakeASIC } from "./pages/SnakeASIC";
 import { DesignCompetition } from "./pages/DesignCompetition";
+import { OTADesign } from "./pages/OTADesign";
 
 function App() {
 
@@ -16,6 +17,7 @@ function App() {
         <Route path="/resume" element = {<Resume/>} />
         <Route path="/snakeasic" element = {<SnakeASIC />} />
         <Route path="/addercomp" element = {<DesignCompetition />} />
+        <Route path="/otadesign" element = {<OTADesign />} />
       </Routes>
     </BrowserRouter>
     </>

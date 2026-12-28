@@ -22,6 +22,15 @@ const projects = [
     },
     {
         id: 3,
+        title: "5T OTA Design & Verification",
+        description: "Designed 5T OTAs in the SkyWater 130 PDK and built XSchem/ngspice testbenches for gain, GBW, phase margin, slew rate, PSRR, and CMRR, plus an AI sizing ablation study.",
+        image: "projects/ota.svg",
+        tags: ["XSchem", "ngspice", "SkyWater 130 PDK", "Analog IC Design", "Testbench Design"],
+        demoUrl: "./otadesign",
+        githubUrl: "#"
+    },
+    {
+        id: 4,
         title: "Dog Treat Launcher",
         description: "Designed and prototyped an embedded electronics game for my dog Brady using a Pocketbeagle microcontroller and Python. ",
         image: "projects/dogtreatlauncher.jpeg",
@@ -30,7 +39,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/Dog-Treat-Launcher"  
     },
     {
-        id: 4,
+        id: 5,
         title: "32b-RISCV",
         description: "Implementing a full 32-bit RISC-V soft processor in Verilog, using QuestaSim to verify functionality.",
         image: "projects/riscv.jpeg",
@@ -39,7 +48,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/32bRISC-V"  
     },
     {
-        id: 5,
+        id: 6,
         title: "D&D Discord Bot",
         description: "Worked in a team to build a Discord bot to facilitate online D&D in under 48 hours for the HackRice Hackathon. Won the First Timers category.",
         image: "projects/dndbot.png",
@@ -48,7 +57,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/dnd-discord-bot"  
     },
     {
-        id: 6,
+        id: 7,
         title: "Tennis Ball Analyzer",
         description: "Went through product lifecyle for low power, Tennis Ball Analyzer. Exercised technical writing, requirements development and system design skills.",
         image: "projects/tennisball.jpeg",
@@ -57,7 +66,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/TennisBallAnalyzer"  
     },
     {
-        id: 7,
+        id: 8,
         title: "16b Single Cycle Processor",
         description: "Developed and tested a 16-bit single cycle processor in Verilog and programmed using AMD Vivado onto a Real Digital Boolean Board.",
         image: "projects/16b.jpeg",
@@ -66,7 +75,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/16-b-Processor"  
     },
     {
-        id: 8,
+        id: 9,
         title: "Radar Gun",
         description: "Developed and tested a Radar Gun for testing speed of Rice Beer Bike Competitors. Exercised PCB design and embedded electronics skills. ",
         image: "projects/radar.png",
@@ -75,7 +84,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/RadarGun"  
     },
     {
-        id: 9,
+        id: 10,
         title: "Rice Robotics Rover",
         description: "Led a team in the development of a power distribution system, RF comms system, and microcontroller motor control system for Rice Rover.",
         image: "projects/rover.png",
@@ -84,7 +93,7 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/Rover-ELEC"
     },
     {
-        id: 10,
+        id: 11,
         title: "Systolic Array Matrix Multiplier",
         description: "Designed a hierarchical systolic array for pipelined 4x4, 16-bit matrix multiplication in Model Composer, reaching a 136 MHz clock, and explored Vitis HLS pragma optimizations with AXI4-Lite ARM interfacing.",
         image: "projects/systolic_array.svg",
@@ -93,7 +102,7 @@ const projects = [
         githubUrl: "#"
     },
     {
-        id: 11,
+        id: 12,
         title: "5-Stage Scoreboard Processor",
         description: "Implemented a 5-stage scoreboard architecture in C, achieving a 50.93% increase in MIPS by adding dynamic register renaming to eliminate WAW and WAR hazards.",
         image: "projects/scoreboard.svg",
