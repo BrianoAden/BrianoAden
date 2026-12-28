@@ -36,6 +36,7 @@ export const education = [
         degree: "B.S. in Electrical & Computer Engineering",
         image: "/images/rice_graduation.jpg",
         imageAlt: "Graduating from Rice with friends at Rice Stadium",
+        imagePosition: "50% 72%",
         details: [
             { heading: "GPA", items: ["3.55 / 4.0"] },
             { heading: "Coursework", items: ["VLSI Systems Design", "Advanced VLSI", "High Performance Computer Architecture", "Digital Logic Design"] },
@@ -73,6 +74,8 @@ export const experience = [
         logo: "/logos/amd.svg",
         logoAlt: "AMD logo",
         role: "Silicon Design Engineer Co-Op",
+        image: "/images/amd_holiday_party.jpg",
+        imageAlt: "Photo booth with my team at the AMD TE holiday party, 2026",
         icon: "Cpu",
         bullets: [],
     },
