@@ -1,34 +1,23 @@
-import { ThemeToggle } from "../components/ThemeToggle";
-import { StarBackground } from "@/components/StarBackground";
-import { Navbar } from "@/components/Navbar";
-import { HeroSection } from "../components/HeroSection";
-import { AboutSection} from "../components/AboutSection";
-import { SkillsSection } from "../components/SkillsSection";
-import { ProjectsSection } from "../components/ProjectsSection";
-import { ContactSection } from "../components/ContactSection";
-import { Footer } from "../components/Footer";
+import { SiteNav } from "../components/v2/SiteNav";
+import { Hero } from "../components/v2/Hero";
+import { Background } from "../components/v2/Background";
+import { Timeline } from "../components/v2/Timeline";
+import { Skills } from "../components/v2/Skills";
+import { AwardsInterests } from "../components/v2/AwardsInterests";
+import { Contact } from "../components/v2/Contact";
+import { SiteFooter } from "../components/v2/SiteFooter";
 
-
-export const Home = () => {
-
-    return (
-      <div className="min-h-screen bg-background text-foreground overflow-x-hidden"> 
-        {/* Theme Toggle */}
-        <ThemeToggle />
-        {/* Background Effects */}
-        <StarBackground />
-        {/* Navbar */}
-        <Navbar />
-        {/* Main Content */}
+export const Home = () => (
+    <div className="min-h-screen bg-white text-ink text-left">
+        <SiteNav />
         <main>
-            <HeroSection />
-            <AboutSection />
-            { /* <SkillsSection /> */ }
-            <ProjectsSection />
-            <ContactSection />
+            <Hero />
+            <Background />
+            <Timeline />
+            <Skills />
+            <AwardsInterests />
+            <Contact />
         </main>
-        {/* Footer */}
-        <Footer />
+        <SiteFooter />
     </div>
-    );
-};
+)

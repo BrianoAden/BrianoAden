@@ -1,26 +1,20 @@
-import { ThemeToggle } from "../components/ThemeToggle";
-import { StarBackground } from "@/components/StarBackground";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "../components/Footer";
+import { SiteNav } from "../components/v2/SiteNav";
+import { SiteFooter } from "../components/v2/SiteFooter";
 import { OTASection } from "../components/OTASection";
 
 
 export const OTADesign = () => {
 
     return (
-      <div className="min-h-screen bg-background text-foreground overflow-x-hidden"> 
-        {/* Theme Toggle */}
-        <ThemeToggle />
-        {/* Background Effects */}
-        <StarBackground />
+      <div className="min-h-screen bg-white text-ink overflow-x-hidden pt-14">
         {/* Navbar */}
-        <Navbar />
+        <SiteNav />
         {/* Main Content */}
         <main>
             <OTASection />
         </main>
         {/* Footer */}
-        <Footer />
+        <SiteFooter />
     </div>
     );
 };
