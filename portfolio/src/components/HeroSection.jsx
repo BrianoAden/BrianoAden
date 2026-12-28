@@ -1,4 +1,4 @@
-import {ArrowDown} from "lucide-react";
+import {ArrowDown, FileText, Github, Linkedin} from "lucide-react";
 
 export const HeroSection = () => {
     return (
@@ -26,9 +26,20 @@ export const HeroSection = () => {
                     Silicon Design Engineer at AMD · M.S. ECE student at Georgia Tech
 
                 </p>
-                <div className = "pt-4 opacity-0 animate-fade-in-delay-4">
+                <div className = "pt-4 flex flex-wrap items-center justify-center gap-4 opacity-0 animate-fade-in-delay-4">
                     <a href = "#projects" className = "button">
                         View My Work
+                    </a>
+                    <a href = "/assets/BrianoAden_Resume.pdf" target = "_blank" rel = "noopener noreferrer" className = "px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300 flex items-center gap-2">
+                        <FileText size={18}/> Resume
+                    </a>
+                </div>
+                <div className = "flex justify-center gap-5 opacity-0 animate-fade-in-delay-4">
+                    <a href = "https://github.com/BrianoAden" target = "_blank" rel = "noopener noreferrer" aria-label = "GitHub" className = "text-foreground/70 hover:text-primary transition-colors duration-300">
+                        <Github size={24}/>
+                    </a>
+                    <a href = "https://www.linkedin.com/in/aden-briano/" target = "_blank" rel = "noopener noreferrer" aria-label = "LinkedIn" className = "text-foreground/70 hover:text-primary transition-colors duration-300">
+                        <Linkedin size={24}/>
                     </a>
                 </div>
             </div>

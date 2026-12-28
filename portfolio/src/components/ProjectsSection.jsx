@@ -1,5 +1,18 @@
 import { ExternalLink, Github, ArrowRight } from "lucide-react"
 import { Link } from "react-router-dom"
+import { useState } from "react"
+
+const FEATURED_COUNT = 6
+const hasUrl = (url) => url && url !== "#"
+const isExternal = (url) => /^https?:\/\//.test(url)
+
+const ProjectLink = ({ url, label, children }) => {
+    if (!hasUrl(url)) return null
+    const cls = "text-foreground/80 hover:text-primary transition-colors duration-300"
+    return isExternal(url)
+        ? <a href={url} target="_blank" rel="noopener noreferrer" aria-label={label} className={cls}>{children}</a>
+        : <Link to={url} aria-label={label} className={cls}>{children}</Link>
+}
 
 const projects = [
     {
@@ -31,39 +44,39 @@ const projects = [
     },
     {
         id: 4,
-        title: "Dog Treat Launcher",
-        description: "Designed and prototyped an embedded electronics game for my dog Brady using a Pocketbeagle microcontroller and Python. ",
-        image: "projects/dogtreatlauncher.jpeg",
-        tags: ["PocketBeagle", "Python", "PCB Design", "Shell Scripting", "Embedded Systems", "System Design and Implementation"],
-        demoUrl: "https://www.hackster.io/aden-briano/edes301-dog-treat-launcher-bcfb15",
-        githubUrl: "https://github.com/BrianoAden/Dog-Treat-Launcher"  
+        title: "5-Stage Scoreboard Processor",
+        description: "Implemented a 5-stage scoreboard architecture in C, achieving a 50.93% increase in MIPS by adding dynamic register renaming to eliminate WAW and WAR hazards.",
+        image: "projects/scoreboard.svg",
+        tags: ["C", "Computer Architecture", "Scoreboarding", "Register Renaming", "Simulation"],
+        demoUrl: "#",
+        githubUrl: "#"
     },
     {
         id: 5,
+        title: "Systolic Array Matrix Multiplier",
+        description: "Designed a hierarchical systolic array for pipelined 4x4, 16-bit matrix multiplication in Model Composer, reaching a 136 MHz clock, and explored Vitis HLS pragma optimizations with AXI4-Lite ARM interfacing.",
+        image: "projects/systolic_array.svg",
+        tags: ["Vitis Model Composer", "Vitis HLS", "AMD Vivado", "MATLAB", "C++", "AXI4-Lite"],
+        demoUrl: "#",
+        githubUrl: "#"
+    },
+    {
+        id: 6,
+        title: "Rice Robotics Rover",
+        description: "Led a team in the development of a power distribution system, RF comms system, and microcontroller motor control system for Rice Rover.",
+        image: "projects/rover.png",
+        tags: ["ESP32", "Motor Control", "C++", "Embedded Systems", "PCB Design", "Power Distribution", "RF Communications"],
+        demoUrl: "#",
+        githubUrl: "https://github.com/BrianoAden/Rover-ELEC"
+    },
+    {
+        id: 7,
         title: "32b-RISCV",
         description: "Implementing a full 32-bit RISC-V soft processor in Verilog, using QuestaSim to verify functionality.",
         image: "projects/riscv.jpeg",
         tags: ["Magic", "Verilog", "Siemens Questasim", "Irsim", "Innovus P&R", "RISC-V", "Computer Architecture"],
         demoUrl: "#",
         githubUrl: "https://github.com/BrianoAden/32bRISC-V"  
-    },
-    {
-        id: 6,
-        title: "D&D Discord Bot",
-        description: "Worked in a team to build a Discord bot to facilitate online D&D in under 48 hours for the HackRice Hackathon. Won the First Timers category.",
-        image: "projects/dndbot.png",
-        tags: ["Python", "Object Oriented Programming", "Discord API", "GitHub", "Version Control", "Time Management"],
-        demoUrl: "https://devpost.com/software/dungeons-and-dragons-discord-bot",
-        githubUrl: "https://github.com/BrianoAden/dnd-discord-bot"  
-    },
-    {
-        id: 7,
-        title: "Tennis Ball Analyzer",
-        description: "Went through product lifecyle for low power, Tennis Ball Analyzer. Exercised technical writing, requirements development and system design skills.",
-        image: "projects/tennisball.jpeg",
-        tags: ["ESP32", "Embedded Systems", "Arduino", "Product Development", "C++", "System Requirements and Verification"],
-        demoUrl: "https://rice.digication.com/aden-briano-1/design-analysis-stage",
-        githubUrl: "https://github.com/BrianoAden/TennisBallAnalyzer"  
     },
     {
         id: 8,
@@ -76,6 +89,24 @@ const projects = [
     },
     {
         id: 9,
+        title: "Tennis Ball Analyzer",
+        description: "Went through product lifecyle for low power, Tennis Ball Analyzer. Exercised technical writing, requirements development and system design skills.",
+        image: "projects/tennisball.jpeg",
+        tags: ["ESP32", "Embedded Systems", "Arduino", "Product Development", "C++", "System Requirements and Verification"],
+        demoUrl: "https://rice.digication.com/aden-briano-1/design-analysis-stage",
+        githubUrl: "https://github.com/BrianoAden/TennisBallAnalyzer"  
+    },
+    {
+        id: 10,
+        title: "Dog Treat Launcher",
+        description: "Designed and prototyped an embedded electronics game for my dog Brady using a Pocketbeagle microcontroller and Python. ",
+        image: "projects/dogtreatlauncher.jpeg",
+        tags: ["PocketBeagle", "Python", "PCB Design", "Shell Scripting", "Embedded Systems", "System Design and Implementation"],
+        demoUrl: "https://www.hackster.io/aden-briano/edes301-dog-treat-launcher-bcfb15",
+        githubUrl: "https://github.com/BrianoAden/Dog-Treat-Launcher"  
+    },
+    {
+        id: 11,
         title: "Radar Gun",
         description: "Developed and tested a Radar Gun for testing speed of Rice Beer Bike Competitors. Exercised PCB design and embedded electronics skills. ",
         image: "projects/radar.png",
@@ -84,37 +115,21 @@ const projects = [
         githubUrl: "https://github.com/BrianoAden/RadarGun"  
     },
     {
-        id: 10,
-        title: "Rice Robotics Rover",
-        description: "Led a team in the development of a power distribution system, RF comms system, and microcontroller motor control system for Rice Rover.",
-        image: "projects/rover.png",
-        tags: ["ESP32", "Motor Control", "C++", "Embedded Systems", "PCB Design", "Power Distribution", "RF Communications"],
-        demoUrl: "#",
-        githubUrl: "https://github.com/BrianoAden/Rover-ELEC"
-    },
-    {
-        id: 11,
-        title: "Systolic Array Matrix Multiplier",
-        description: "Designed a hierarchical systolic array for pipelined 4x4, 16-bit matrix multiplication in Model Composer, reaching a 136 MHz clock, and explored Vitis HLS pragma optimizations with AXI4-Lite ARM interfacing.",
-        image: "projects/systolic_array.svg",
-        tags: ["Vitis Model Composer", "Vitis HLS", "AMD Vivado", "MATLAB", "C++", "AXI4-Lite"],
-        demoUrl: "#",
-        githubUrl: "#"
-    },
-    {
         id: 12,
-        title: "5-Stage Scoreboard Processor",
-        description: "Implemented a 5-stage scoreboard architecture in C, achieving a 50.93% increase in MIPS by adding dynamic register renaming to eliminate WAW and WAR hazards.",
-        image: "projects/scoreboard.svg",
-        tags: ["C", "Computer Architecture", "Scoreboarding", "Register Renaming", "Simulation"],
-        demoUrl: "#",
-        githubUrl: "#"
+        title: "D&D Discord Bot",
+        description: "Worked in a team to build a Discord bot to facilitate online D&D in under 48 hours for the HackRice Hackathon. Won the First Timers category.",
+        image: "projects/dndbot.png",
+        tags: ["Python", "Object Oriented Programming", "Discord API", "GitHub", "Version Control", "Time Management"],
+        demoUrl: "https://devpost.com/software/dungeons-and-dragons-discord-bot",
+        githubUrl: "https://github.com/BrianoAden/dnd-discord-bot"  
     }
 ]
 
 
 
 export const ProjectsSection = () => {
+    const [showAll, setShowAll] = useState(false)
+    const visible = showAll ? projects : projects.slice(0, FEATURED_COUNT)
     return <section id = "projects" className="py-24 px-4 relative">
         <div className="container mx-auto max-w-5xl">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center"> Featured <span className="text-primary"> Projects </span></h2>
@@ -124,8 +139,8 @@ export const ProjectsSection = () => {
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {projects.map((project, key) => (
-                    <div key={key} className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover relative">
+                {visible.map((project) => (
+                    <div key={project.id} className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover relative">
                         <div className="h-48 overflow-hidden">
                             <img src={project.image} alt={project.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"/>
                         </div>
@@ -143,16 +158,24 @@ export const ProjectsSection = () => {
                         <p className="text-muted-foreground text-sm mb-0"> {project.description} </p>
                         </div>
                             <div className="flex space-x-3 absolute bottom-0 left-5 size-12">
-                                <Link to = {project.demoUrl} className="text-foreground/80 hover:text-primary transition-colors duration-300 bottom"> <ExternalLink size={20}/> </Link>
-                                <Link to = {project.githubUrl} className="text-foreground/80 hover:text-primary transition-colors duration-300 bottom"> <Github size={20}/> </Link>
+                                <ProjectLink url={project.demoUrl} label={`${project.title} report`}><ExternalLink size={20}/></ProjectLink>
+                                <ProjectLink url={project.githubUrl} label={`${project.title} on GitHub`}><Github size={20}/></ProjectLink>
                             </div>
                         </div>
                     </div>
             ))}
             </div>
 
+            {projects.length > FEATURED_COUNT && (
+                <div className="text-center mt-10">
+                    <button type="button" onClick={() => setShowAll(prev => !prev)} className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300">
+                        {showAll ? "Show fewer projects" : `Show all ${projects.length} projects`}
+                    </button>
+                </div>
+            )}
+
             <div className="text-center mt-12">
-                <a className="button w-fit flex items-center mx-auto gap-2" href="https://github.com/BrianoAden" target="_blank">
+                <a className="button w-fit flex items-center mx-auto gap-2" href="https://github.com/BrianoAden" target="_blank" rel="noopener noreferrer">
                     Check out my Github! <ArrowRight size={60}/>
                 </a>
             </div>
