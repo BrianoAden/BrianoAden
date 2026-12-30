@@ -5,6 +5,7 @@ export const links = {
     github: "https://github.com/BrianoAden",
     linkedin: "https://www.linkedin.com/in/aden-briano/",
     resume: "/assets/BrianoAden_Resume.pdf",
+    notes: "https://notes.adenbriano.fyi",
 }
 
 export const affiliations = [

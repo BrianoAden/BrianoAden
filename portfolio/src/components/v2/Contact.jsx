@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { BookOpen, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import { links } from "../../data/content";
 import { SectionTitle } from "./SectionTitle";
 
@@ -21,6 +21,7 @@ export const Contact = () => {
                     <p className="flex items-center gap-3"><MapPin size={18} /> Austin, TX</p>
                     <a href={links.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-ink"><Linkedin size={18} /> LinkedIn</a>
                     <a href={links.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-ink"><Github size={18} /> GitHub</a>
+                    <a href={links.notes} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-ink"><BookOpen size={18} /> Engineering Notes</a>
                 </div>
                 <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
